@@ -110,7 +110,7 @@ export const CONTACT_CONFIG = {
   social: {
     instagram: 'https://www.instagram.com/elianeferreira.corretora/',
     facebook: 'https://www.instagram.com/elianeferreira.corretora/',
-    whatsapp: 'https://wa.me/5541996495225'
+    whatsapp: 'https://wa.me/5541996495225?text=Ola%2C%20tenho%20interesse%20no%20apartamento%20Botanique'
   }
 } as const;
 
