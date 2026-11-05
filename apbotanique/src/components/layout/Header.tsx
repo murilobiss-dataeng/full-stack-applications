@@ -1,4 +1,4 @@
-﻿import Link from 'next/link';
+import Link from 'next/link';
 
 export default function Header () {
   return (
@@ -23,8 +23,8 @@ export default function Header () {
                 </p>
               </div>
               <div className="bg-white/20 px-4 py-2 rounded-lg">
-                <p className="text-xs text-green-100">Condomínio</p>
-                <p className="text-lg font-bold">R$ 254</p>
+                <p className="text-xs text-green-100">Taxa condo.</p>
+                <p className="text-lg font-bold">R$ 379</p>
               </div>
             </div>
           </div>

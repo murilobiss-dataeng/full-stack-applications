@@ -13,7 +13,8 @@ Landing page do Residencial Botanique (Jardim Botanico, Curitiba), com painel ad
 - Banheiros: 2
 - Vagas: 2
 - Preco: **R$ 799.000**
-- Condominio: R$ 254,10/mes
+- Condominio (taxa ordinaria): R$ 378,99/mes
+- Caixa do condominio: + de R$ 80.000
 - IPTU: R$ 1.050/ano
 - Endereco: Av. Prefeito Mauricio Fruet, 1270 - Jardim Botanico, Curitiba/PR
 

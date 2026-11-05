@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 export default function PriceHighlight () {
   return (
@@ -42,7 +42,7 @@ export default function PriceHighlight () {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4 mb-4 sm:mb-6 max-w-2xl mx-auto">
                   <div className="bg-yellow-50 p-3 sm:p-4 rounded-lg sm:rounded-xl border border-yellow-200">
                     <div className="flex items-center justify-center gap-1 sm:gap-2 text-yellow-800 mb-2">
-                      <span className="font-bold font-heading text-sm sm:text-base">Condomínio: R$ 254,10/mês</span>
+                      <span className="font-bold font-heading text-sm sm:text-base">Condomínio: R$ 378,99/mês</span>
                     </div>
                     <p className="text-center text-yellow-700 text-xs sm:text-sm font-body">
                       Um dos condomínios mais baratos de Curitiba!
@@ -51,7 +51,7 @@ export default function PriceHighlight () {
 
                   <div className="bg-blue-50 p-3 sm:p-4 rounded-lg sm:rounded-xl border border-blue-200">
                     <div className="flex items-center justify-center gap-1 sm:gap-2 text-blue-800 mb-2">
-                      <span className="font-bold font-heading text-sm sm:text-base">+ de R$ 90.000 em caixa</span>
+                      <span className="font-bold font-heading text-sm sm:text-base">+ de R$ 80.000 em caixa</span>
                     </div>
                     <p className="text-center text-blue-700 text-xs sm:text-sm font-body">
                       Para obras de melhoria, pintura e manutenção

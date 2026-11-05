@@ -12,7 +12,7 @@ export default function PropertyHighlights () {
       icon: '🏢',
       title: 'Área Total',
       value: '113,84m²',
-      description: 'Incluindo áreas comuns'
+      description: 'Incluindo áreas comuns e garagem'
     },
     {
       icon: '🛏️',

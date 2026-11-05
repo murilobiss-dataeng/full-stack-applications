@@ -11,19 +11,19 @@ export default function Features () {
           <h3 className="text-2xl font-semibold mb-6 text-gray-900">Detalhes do Condomínio</h3>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="text-center p-4 bg-primary-50 rounded-lg">
-              <div className="text-2xl font-bold text-primary-600">R$ 254,10</div>
-              <div className="text-sm text-gray-600">Total Mensal</div>
+              <div className="text-2xl font-bold text-primary-600">R$ 378,99</div>
+              <div className="text-sm text-gray-600">Taxa Ordinária</div>
             </div>
             <div className="text-center p-4 bg-primary-50 rounded-lg">
-              <div className="text-2xl font-bold text-primary-600">R$ 231,00</div>
-              <div className="text-sm text-gray-600">Quota Mensal</div>
+              <div className="text-2xl font-bold text-primary-600">R$ 99,76</div>
+              <div className="text-sm text-gray-600">Fundo de Obras</div>
             </div>
             <div className="text-center p-4 bg-primary-50 rounded-lg">
-              <div className="text-2xl font-bold text-primary-600">R$ 23,10</div>
+              <div className="text-2xl font-bold text-primary-600">R$ 37,90</div>
               <div className="text-sm text-gray-600">Fundo de Reserva</div>
             </div>
             <div className="text-center p-4 bg-green-50 rounded-lg">
-              <div className="text-2xl font-bold text-green-600">+R$ 90.000</div>
+              <div className="text-2xl font-bold text-green-600">+R$ 80.000</div>
               <div className="text-sm text-gray-600">Em caixa para obras</div>
             </div>
           </div>

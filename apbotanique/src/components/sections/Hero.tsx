@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import {useState, useEffect} from 'react';
 import { analytics } from '@/lib/analytics/realTimeTracker';
@@ -94,9 +94,9 @@ export default function Hero () {
                 </div>
                 <div className="text-center">
                   <div className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold text-blue-400 mb-1 sm:mb-2 text-shadow">
-                    R$ 254
+                    R$ 379
                   </div>
-                  <div className="text-xs text-gray-300 font-body">Condomínio</div>
+                  <div className="text-xs text-gray-300 font-body">Taxa condo.</div>
                 </div>
                 <div className="text-center">
                   <div className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold text-purple-400 mb-1 sm:mb-2 text-shadow">

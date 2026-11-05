@@ -3,11 +3,18 @@
 export default function RegionDevelopment () {
   const developments = [
     {
-      title: 'Parque Autódromo',
-      description: 'Parque urbano com pista de caminhada, quadras esportivas e área de lazer',
+      title: 'Parc Autódromo',
+      description: 'Parque urbano com pista de caminhada, quadras esportivas e área de lazer — forte vetor de valorização da região',
       distance: '1,8 km',
       icon: '🏃',
-      status: 'Em funcionamento'
+      status: 'Valorização'
+    },
+    {
+      title: 'Revitalização Av. Maurício Fruet',
+      description: 'Obra de revitalização e intervenção no viaduto da Av. Prefeito Maurício Fruet — melhora de acesso, mobilidade e valorização do entorno',
+      distance: 'Na avenida',
+      icon: '🚧',
+      status: 'Em obras / valorização'
     },
     {
       title: 'Novo Terminal do Capão da Imbuia',

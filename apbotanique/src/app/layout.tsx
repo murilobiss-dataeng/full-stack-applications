@@ -1,4 +1,4 @@
-﻿import type { Metadata } from 'next'
+import type { Metadata } from 'next'
 import { Inter, Montserrat } from 'next/font/google'
 import './globals.css'
 import Script from 'next/script'
@@ -147,7 +147,7 @@ const structuredData = {
     {
       "@type": "PropertyValue",
       "name": "Área Total",
-      "value": "113m²"
+      "value": "113,84m²"
     },
     {
       "@type": "PropertyValue",
@@ -177,7 +177,7 @@ const structuredData = {
     {
       "@type": "PropertyValue",
       "name": "Condomínio",
-      "value": "R$ 254,10/mês"
+      "value": "R$ 378,99/mês (taxa ordinária)"
     }
   ],
   "geo": {

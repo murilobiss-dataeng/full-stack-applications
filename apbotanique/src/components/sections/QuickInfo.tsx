@@ -3,59 +3,43 @@
 export default function QuickInfo () {
   const infoItems = [
     {icon: '📏', value: '~80m²', label: 'Área Privativa', color: 'text-green-600'},
-    {icon: '🏠', value: '113m²', label: 'Área Total', color: 'text-blue-600'},
+    {icon: '🏠', value: '113,84m²', label: 'Área Total', color: 'text-blue-600'},
     {icon: '🛏️', value: '2', label: 'Quartos', color: 'text-purple-600'},
     {icon: '🛁', value: '1', label: 'Suíte', color: 'text-pink-600'},
     {icon: '🚗', value: '2', label: 'Vagas', color: 'text-orange-600'},
     {icon: '🚿', value: '2', label: 'Banheiros', color: 'text-indigo-600'},
-    {icon: '🍽️', value: 'Área Gourmet', label: 'Sacada ampla', color: 'text-red-600'},
+    {icon: '🍽️', value: 'Gourmet', label: 'Sacada ampla', color: 'text-red-600'},
     {icon: '📄', value: 'R$ 1.050', label: 'IPTU Anual', color: 'text-teal-600'},
-    {icon: '🏢', value: '2020', label: 'Primeiro Morador', color: 'text-cyan-600'}
+    {icon: '🏢', value: '2020', label: '1º Morador', color: 'text-cyan-600'}
   ];
 
   return (
-    <section className="py-8 sm:py-12 md:py-16 bg-gradient-to-br from-gray-50 to-gray-100">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-6 sm:mb-8">
-          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-2 font-heading">
+    <section className="py-8 sm:py-10 bg-gradient-to-br from-gray-50 to-gray-100">
+      <div className="container mx-auto px-4 max-w-5xl">
+        <div className="text-center mb-5 sm:mb-6">
+          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-1 font-heading">
             Características do Imóvel
           </h2>
-          <p className="text-sm sm:text-base text-gray-600 font-body">
-            Conheça todos os detalhes deste apartamento exclusivo
+          <p className="text-sm text-gray-600 font-body">
+            Detalhes deste apartamento no Residencial Botanique
           </p>
         </div>
-        
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-5 xl:grid-cols-9 gap-3 sm:gap-4 md:gap-6">
+
+        <div className="grid grid-cols-3 gap-2 sm:gap-3 md:gap-4">
           {infoItems.map((item, index) => (
             <div
               key={index}
-              className="bg-white p-3 sm:p-4 md:p-6 rounded-xl sm:rounded-2xl shadow-soft hover:shadow-lg transition-all duration-300 hover:-translate-y-1 sm:hover:-translate-y-2 text-center group border border-gray-100"
+              className="bg-white rounded-xl shadow-sm border border-gray-100 px-2 py-3 sm:p-4 text-center flex flex-col items-center justify-center min-h-[88px] sm:min-h-[110px]"
             >
-              <div className="text-xl sm:text-2xl md:text-3xl mb-2 sm:mb-3 group-hover:scale-110 transition-transform duration-300">
-                {item.icon}
-              </div>
-              <div className={`text-xs sm:text-sm md:text-lg font-bold mb-1 sm:mb-2 ${item.color}`}>
+              <div className="text-base sm:text-xl mb-1 leading-none">{item.icon}</div>
+              <div className={`text-[11px] sm:text-sm font-bold leading-tight ${item.color}`}>
                 {item.value}
               </div>
-              <div className="text-xs text-gray-600 font-body">
+              <div className="text-[10px] sm:text-xs text-gray-500 font-body mt-0.5 leading-tight">
                 {item.label}
               </div>
             </div>
           ))}
-        </div>
-        
-        {/* Admin Button */}
-        <div className="text-center mt-8 p-4 bg-white rounded-xl shadow-lg border-2 border-gray-200">
-          <p className="text-sm text-gray-600 mb-2">Portal Administrativo</p>
-          <a
-            href="/admin"
-            className="inline-flex items-center gap-2 bg-red-600 text-white px-6 py-3 rounded-lg text-base font-semibold hover:bg-red-700 transition-colors duration-200 shadow-md hover:shadow-lg"
-          >
-            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
-            </svg>
-            Acessar Portal Admin
-          </a>
         </div>
       </div>
     </section>

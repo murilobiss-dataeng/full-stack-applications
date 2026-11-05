@@ -25,7 +25,7 @@ export default function Video () {
               <video
                 className="w-full h-auto max-h-[50vh] sm:max-h-[60vh] md:max-h-[70vh] lg:max-h-none"
                 controls
-                poster="/images/others/nova.avif"
+                poster="/images/fachada/fachada1.jpg"
                 preload="metadata"
                 playsInline
                 controlsList="nodownload"
