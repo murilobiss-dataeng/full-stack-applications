@@ -39,7 +39,9 @@ export function formatPhone (phone: string): string {
 export function generateWhatsAppUrl (phone: string, message: string): string {
   const cleanedPhone = phone.replace(/\D/g, '');
   const encodedMessage = encodeURIComponent(message);
-  return `https://wa.me/55${cleanedPhone}?text=${encodedMessage}`;
+  const phone = cleanedPhone.startsWith('55') ? cleanedPhone : `55${cleanedPhone}`;
+  return `https://api.whatsapp.com/send?phone=${phone}&text=${encodedMessage}`;
+
 }
 
 /**
