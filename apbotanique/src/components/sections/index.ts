@@ -9,3 +9,5 @@ export {default as Region} from './Region';
 export {default as OptionalItems} from './OptionalItems';
 export {default as CondominiumDetails} from './CondominiumDetails';
 export {default as Contact} from './Contact';
+export {default as Valorization} from './Valorization';
+

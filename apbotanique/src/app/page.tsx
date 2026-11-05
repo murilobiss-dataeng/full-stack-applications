@@ -11,6 +11,7 @@ import OptionalItems from '@/components/sections/OptionalItems'
 import FloorPlan from '@/components/sections/FloorPlan'
 import Video from '@/components/sections/Video'
 import RegionDevelopment from '@/components/sections/RegionDevelopment'
+import Valorization from '@/components/sections/Valorization'
 import PropertyHighlights from '@/components/sections/PropertyHighlights'
 import Contact from '@/components/sections/Contact'
 import FloatingWhatsApp from '@/components/ui/FloatingWhatsApp'
@@ -30,6 +31,7 @@ export default function Home() {
       <PropertyHighlights />
       <Location />
       <Region />
+      <Valorization />
       <RegionDevelopment />
       <OptionalItems />
       <Contact />
