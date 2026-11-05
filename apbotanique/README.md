@@ -1,29 +1,27 @@
-# Botanique — Apartamento no Jardim Botânico
+# Botanique - Apartamento no Jardim Botanico
 
-Landing page para venda do apartamento no Residencial Botanique (Jardim Botânico, Curitiba), com painel admin e analytics.
+Landing page do Residencial Botanique (Jardim Botanico, Curitiba), com painel admin e analytics.
 
-**Site:** https://apbotanique.vercel.app  
-**Repo:** pasta `apbotanique/` dentro de [full-stack-applications](https://github.com/murilobiss-dataeng/full-stack-applications)
+- Site: https://apbotanique.vercel.app
+- Codigo: `full-stack-applications/apbotanique`
 
-## Imóvel
+## Imovel
 
-| Item | Valor |
-|------|-------|
-| Área privativa | ~80 m² |
-| Área total | ~113 m² |
-| Quartos | 2 (1 suíte) |
-| Banheiros | 2 |
-| Vagas | 2 |
-| Preço | **R$ 799.000** |
-| Condomínio | R$ 254,10/mês |
-| IPTU | R$ 1.050/ano |
-| Endereço | Av. Prefeito Maurício Fruet, 1270 — Jardim Botânico, Curitiba/PR |
+- Area privativa: ~80 m2
+- Area total: ~113 m2
+- Quartos: 2 (1 suite)
+- Banheiros: 2
+- Vagas: 2
+- Preco: **R$ 799.000**
+- Condominio: R$ 254,10/mes
+- IPTU: R$ 1.050/ano
+- Endereco: Av. Prefeito Mauricio Fruet, 1270 - Jardim Botanico, Curitiba/PR
 
 ## Contato
 
-- **Corretora:** Eliane Ferreira Corretora
-- **WhatsApp / Telefone:** [(41) 99649-5225](https://wa.me/5541996495225)
-- **Instagram:** [@elianeferreira.corretora](https://www.instagram.com/elianeferreira.corretora/)
+- Corretora: Eliane Ferreira Corretora
+- WhatsApp / Telefone: (41) 99649-5225 - https://wa.me/5541996495225
+- Instagram: https://www.instagram.com/elianeferreira.corretora/
 
 ## Stack
 
@@ -32,7 +30,7 @@ Landing page para venda do apartamento no Residencial Botanique (Jardim Botânico
 - Tailwind CSS
 - Analytics local (localStorage) + painel `/admin`
 
-## Instalação
+## Instalacao
 
 ```bash
 git clone https://github.com/murilobiss-dataeng/full-stack-applications.git
@@ -41,41 +39,39 @@ npm install
 npm run dev
 ```
 
-Abra http://localhost:3000  
-Admin: http://localhost:3000/admin
+- App: http://localhost:3000
+- Admin: http://localhost:3000/admin
 
 ## Estrutura
 
 ```text
 apbotanique/
-??? public/                 # Imagens e vídeo
-??? docs/                   # Documentação auxiliar
-??? src/
-    ??? app/
-    ?   ??? admin/          # Painel de administração
-    ?   ??? layout.tsx
-    ?   ??? page.tsx
-    ??? components/
-    ?   ??? layout/         # Header, Footer
-    ?   ??? sections/       # Seções da landing
-    ?   ??? ui/             # WhatsApp flutuante, etc.
-    ??? hooks/
-    ??? lib/
-    ?   ??? analytics/
-    ?   ??? config/         # site.ts (preço, contato)
-    ?   ??? constants/
-    ??? types/
-    ??? utils/
+  public/                 # imagens e video
+  docs/
+  src/
+    app/
+      admin/              # painel
+      layout.tsx
+      page.tsx
+    components/
+      layout/             # Header, Footer
+      sections/           # secoes da landing
+      ui/                 # WhatsApp flutuante
+    hooks/
+    lib/
+      analytics/
+      config/             # site.ts (preco, contato)
+      constants/
+    types/
+    utils/
 ```
 
-## Personalização
+## Personalizacao
 
-| O quê | Onde |
-|-------|------|
-| Preço e contato | `src/lib/config/site.ts` |
-| Textos / SEO | `src/app/layout.tsx`, seções em `src/components/sections/` |
-| Cores | `tailwind.config.ts` |
-| WhatsApp flutuante | `src/components/ui/FloatingWhatsApp.tsx` |
+- Preco e contato: `src/lib/config/site.ts`
+- Textos / SEO: `src/app/layout.tsx` e `src/components/sections/`
+- Cores: `tailwind.config.ts`
+- WhatsApp: `src/components/ui/FloatingWhatsApp.tsx`
 
 ## Deploy (Vercel)
 
@@ -84,8 +80,8 @@ cd apbotanique
 npx vercel --prod
 ```
 
-Root Directory no Vercel: `apbotanique` (se o projeto estiver ligado ao monorepo).
+Se o projeto Vercel apontar para o monorepo, use Root Directory: `apbotanique`.
 
-## Licença
+## Licenca
 
 Projeto privado. Todos os direitos reservados.
