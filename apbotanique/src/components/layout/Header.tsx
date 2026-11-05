@@ -72,7 +72,7 @@ export default function Header () {
             {/* Botão de Contato */}
             <div className="flex items-center space-x-4">
               <Link
-                href="https://api.whatsapp.com/send?phone=5541996495225&text=Ola%2C%20tenho%20interesse%20no%20apartamento%20Botanique"
+                href="https://wa.me/5541996495225?text=Ola%2C%20tenho%20interesse%20no%20apartamento%20Botanique"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => {

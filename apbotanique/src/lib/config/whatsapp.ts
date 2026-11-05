@@ -3,9 +3,9 @@ export const WHATSAPP_PHONE = '5541996495225';
 export const WHATSAPP_DISPLAY = '(41) 99649-5225';
 
 /**
- * Usa api.whatsapp.com (oficial). wa.me costuma dar ERR_CONNECTION_RESET
- * atrás de proxy/firewall corporativo (ex.: Zscaler).
- * Texto curto e 100% ASCII / já percent-encoded.
+ * wa.me é o formato mais compatível com WhatsApp / WhatsApp Business no celular.
+ * (api.whatsapp.com às vezes falha com "não é possível abrir com WhatsApp Business")
+ * Texto curto ASCII, já percent-encoded.
  */
 export const WHATSAPP_URL =
-  'https://api.whatsapp.com/send?phone=5541996495225&text=Ola%2C%20tenho%20interesse%20no%20apartamento%20Botanique';
+  'https://wa.me/5541996495225?text=Ola%2C%20tenho%20interesse%20no%20apartamento%20Botanique';

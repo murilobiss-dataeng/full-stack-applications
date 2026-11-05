@@ -1,4 +1,4 @@
-﻿// Configuração centralizada do site Botanique
+// Configuração centralizada do site Botanique
 export const siteConfig = {
   // Informações básicas
   name: 'Botanique',
@@ -35,7 +35,7 @@ export const siteConfig = {
   social: {
     instagram: 'https://www.instagram.com/elianeferreira.corretora/',
     facebook: 'https://www.instagram.com/elianeferreira.corretora/',
-    whatsapp: 'https://api.whatsapp.com/send?phone=5541996495225&text=Ola%2C%20tenho%20interesse%20no%20apartamento%20Botanique'
+    whatsapp: 'https://wa.me/5541996495225?text=Ola%2C%20tenho%20interesse%20no%20apartamento%20Botanique'
   },
 
   // SEO

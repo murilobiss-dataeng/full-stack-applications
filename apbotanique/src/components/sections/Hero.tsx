@@ -110,7 +110,7 @@ export default function Hero () {
             {/* Botões de Ação */}
             <div className="flex flex-col sm:flex-row gap-2 sm:gap-3 md:gap-4 justify-center">
               <a
-                href="https://api.whatsapp.com/send?phone=5541996495225&text=Ola%2C%20tenho%20interesse%20no%20apartamento%20Botanique"
+                href="https://wa.me/5541996495225?text=Ola%2C%20tenho%20interesse%20no%20apartamento%20Botanique"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => analytics?.trackWhatsAppClick()}

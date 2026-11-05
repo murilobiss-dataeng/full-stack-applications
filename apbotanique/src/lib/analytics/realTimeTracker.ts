@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 export interface UserSession {
   id: string;
@@ -279,7 +279,7 @@ class RealTimeAnalytics {
   trackWhatsAppClick() {
     this.trackAction('whatsapp_click', {
       button: 'WhatsApp',
-      url: 'https://api.whatsapp.com/send?phone=5541996495225&text=Ola%2C%20tenho%20interesse%20no%20apartamento%20Botanique'
+      url: 'https://wa.me/5541996495225?text=Ola%2C%20tenho%20interesse%20no%20apartamento%20Botanique'
     });
   }
 

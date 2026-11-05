@@ -40,7 +40,7 @@ export function generateWhatsAppUrl (phone: string, message: string): string {
   const cleanedPhone = phone.replace(/\D/g, '');
   const encodedMessage = encodeURIComponent(message);
   const withCountry = cleanedPhone.startsWith('55') ? cleanedPhone : `55${cleanedPhone}`;
-  return `https://api.whatsapp.com/send?phone=${withCountry}&text=${encodedMessage}`;
+  return `https://wa.me/${withCountry}?text=${encodedMessage}`;
 
 }
 
