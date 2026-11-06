@@ -1,0 +1,100 @@
+'use client'
+
+import { motion } from 'framer-motion'
+import ProposalDiagram from './ProposalDiagram'
+import { proposta, construidaAtual, construidaProposta } from '@/data/areas'
+import { m2 } from '@/lib/format'
+
+const renders = [
+  {
+    src: '/images/proposta-fachada.jpg',
+    alt: 'Fachada com pintura moderna grafite',
+    label: 'Fachada renovada',
+  },
+  {
+    src: '/images/proposta-cozinha-ampliada.jpg',
+    alt: 'Cozinha ampliada no lugar da churrasqueira',
+    label: 'Cozinha ampliada',
+  },
+  {
+    src: '/images/proposta-fundo-gourmet.jpg',
+    alt: 'Fundo com espaço gourmet coberto',
+    label: 'Fundo + gourmet',
+  },
+  {
+    src: '/images/proposta-gourmet-detalhe.jpg',
+    alt: 'Detalhe do espaço gourmet',
+    label: 'Gourmet detalhe',
+  },
+]
+
+export default function Proposal() {
+  return (
+    <section id="proposta" className="relative border-t border-white/10 bg-mist py-20 md:py-28">
+      <div className="mx-auto max-w-6xl px-5 md:px-8">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '-80px' }}
+          transition={{ duration: 0.6 }}
+        >
+          <p className="text-xs uppercase tracking-[0.3em] text-sage-400">Proposta</p>
+          <h2 className="mt-3 font-display text-4xl text-ink-50 md:text-5xl text-balance">
+            Cozinha maior + gourmet no fundo
+          </h2>
+          <p className="mt-4 max-w-2xl text-ink-300">
+            A churrasqueira atual ({m2(proposta.churrasqueiraAtual)}) vira continuidade da cozinha
+            ({m2(proposta.cozinhaAtual)} → {m2(proposta.cozinhaAmpliada)}). No pátio gramado, um
+            pavilhão gourmet de {m2(proposta.gourmetNovo)} ({proposta.gourmetDims}), sobrando{' '}
+            {m2(proposta.patioRestante)} de gramado.
+          </p>
+        </motion.div>
+
+        <div className="mt-10 grid gap-4 sm:grid-cols-3">
+          {[
+            { label: 'Construída atual', value: m2(construidaAtual) },
+            { label: 'Após reforma', value: m2(construidaProposta) },
+            { label: 'Ganho coberto', value: `+ ${m2(proposta.gourmetNovo)}` },
+          ].map((s) => (
+            <div key={s.label} className="border border-white/10 bg-ink-900/50 px-5 py-4">
+              <p className="text-xs uppercase tracking-wider text-ink-400">{s.label}</p>
+              <p className="mt-1 font-display text-2xl text-sage-300">{s.value}</p>
+            </div>
+          ))}
+        </div>
+
+        <div className="mt-12">
+          <ProposalDiagram />
+        </div>
+
+        <div className="mt-14">
+          <h3 className="font-display text-2xl text-ink-50">Como ficaria</h3>
+          <p className="mt-2 max-w-xl text-sm text-ink-400">
+            Visualizações estimadas — estética moderna/premium, alinhada à fachada grafite atual.
+            São referências de intenção, não projeto executivo.
+          </p>
+          <div className="mt-8 grid gap-4 md:grid-cols-2">
+            {renders.map((r, i) => (
+              <motion.figure
+                key={r.src}
+                initial={{ opacity: 0, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.08, duration: 0.5 }}
+                className="group overflow-hidden border border-white/10 bg-ink-900"
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={r.src}
+                  alt={r.alt}
+                  className="aspect-[16/10] w-full object-cover transition duration-700 group-hover:scale-[1.03]"
+                />
+                <figcaption className="px-4 py-3 text-sm text-ink-300">{r.label}</figcaption>
+              </motion.figure>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}
