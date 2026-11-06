@@ -35,8 +35,8 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="mt-6 max-w-xl text-base text-ink-200 md:text-lg"
         >
-          Ampliar a cozinha onde hoje fica a churrasqueira e montar um espaço gourmet no pátio
-          gramado do fundo — com o levantamento de área item a item das plantas originais.
+          Fechar a churrasqueira como cozinha nova em conceito aberto com a sala, e criar o
+          gourmet no fundo da casa — com área construída item a item até os 183 m².
         </motion.p>
         <motion.div
           initial={{ opacity: 0 }}

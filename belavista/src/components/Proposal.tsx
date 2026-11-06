@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion'
 import ProposalDiagram from './ProposalDiagram'
-import { proposta, construidaAtual, construidaProposta } from '@/data/areas'
+import { proposta, construidaAtual, construidaProposta, somaPlantasCobertas } from '@/data/areas'
 import { m2 } from '@/lib/format'
 
 const renders = [
@@ -40,21 +40,24 @@ export default function Proposal() {
         >
           <p className="text-xs uppercase tracking-[0.3em] text-sage-400">Proposta</p>
           <h2 className="mt-3 font-display text-4xl text-ink-50 md:text-5xl text-balance">
-            Cozinha maior + gourmet no fundo
+            Cozinha fechada + gourmet no fundo
           </h2>
           <p className="mt-4 max-w-2xl text-ink-300">
-            A churrasqueira atual ({m2(proposta.churrasqueiraAtual)}) vira continuidade da cozinha
-            ({m2(proposta.cozinhaAtual)} → {m2(proposta.cozinhaAmpliada)}). No pátio gramado, um
-            pavilhão gourmet de {m2(proposta.gourmetNovo)} ({proposta.gourmetDims}), sobrando{' '}
-            {m2(proposta.patioRestante)} de gramado.
+            Fechar a churrasqueira atual ({m2(proposta.churrasqueiraAtual)}) como{' '}
+            <strong className="text-ink-50">cozinha nova interna</strong> (
+            {m2(proposta.cozinhaAtual)} → {m2(proposta.cozinhaAmpliada)}), em{' '}
+            <strong className="text-ink-50">conceito aberto com a sala de estar</strong>. O espaço
+            gourmet novo ({m2(proposta.gourmetNovo)}, {proposta.gourmetDims}) fica no{' '}
+            <strong className="text-ink-50">fundo da casa</strong>, no pátio gramado — não colado na
+            cozinha.
           </p>
         </motion.div>
 
         <div className="mt-10 grid gap-4 sm:grid-cols-3">
           {[
-            { label: 'Construída atual', value: m2(construidaAtual) },
-            { label: 'Após reforma', value: m2(construidaProposta) },
-            { label: 'Ganho coberto', value: `+ ${m2(proposta.gourmetNovo)}` },
+            { label: 'Construída ref. (183)', value: m2(construidaAtual) },
+            { label: 'Soma A: plantas', value: m2(somaPlantasCobertas) },
+            { label: 'Após + gourmet', value: m2(construidaProposta) },
           ].map((s) => (
             <div key={s.label} className="border border-white/10 bg-ink-900/50 px-5 py-4">
               <p className="text-xs uppercase tracking-wider text-ink-400">{s.label}</p>
