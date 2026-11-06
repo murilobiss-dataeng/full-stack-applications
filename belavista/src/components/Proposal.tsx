@@ -18,13 +18,18 @@ const renders = [
   },
   {
     src: '/images/proposta-fundo-gourmet.jpg',
-    alt: 'Fundo com espaço gourmet coberto',
-    label: 'Fundo + gourmet',
+    alt: 'Fundo com piscina, deck e gourmet em vidro',
+    label: 'Fundo · piscina + gourmet',
   },
   {
     src: '/images/proposta-gourmet-detalhe.jpg',
-    alt: 'Detalhe do espaço gourmet',
-    label: 'Gourmet detalhe',
+    alt: 'Interior do gourmet com vidro e churrasqueira',
+    label: 'Gourmet · vidro e churrasqueira',
+  },
+  {
+    src: '/images/ref-gourmet-estilo.jpg',
+    alt: 'Referência de estilo desejado',
+    label: 'Referência de estilo',
   },
 ]
 
@@ -73,8 +78,8 @@ export default function Proposal() {
         <div className="mt-14">
           <h3 className="font-display text-2xl text-ink-50">Como ficaria</h3>
           <p className="mt-2 max-w-xl text-sm text-ink-400">
-            Visualizações estimadas — estética moderna/premium, alinhada à fachada grafite atual.
-            São referências de intenção, não projeto executivo.
+            Direção visual: gourmet fechado em vidro preto, deck e piscina no fundo — no espírito da
+            referência. São estudos de intenção, não projeto executivo.
           </p>
           <div className="mt-8 grid gap-4 md:grid-cols-2">
             {renders.map((r, i) => (
