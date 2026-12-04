@@ -2,7 +2,8 @@
 
 import { useEffect, useState } from 'react'
 import { ArrowUp, Share2 } from 'lucide-react'
-import { party } from '@/data/party'
+
+const SITE_URL = process.env['NEXT_PUBLIC_SITE_URL'] || 'https://maite.vercel.app'
 
 export default function FloatingActions() {
   const [showTop, setShowTop] = useState(false)
@@ -14,31 +15,26 @@ export default function FloatingActions() {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
-  async function shareWhatsApp() {
-    const url =
-      process.env['NEXT_PUBLIC_SITE_URL'] ||
-      (typeof window !== 'undefined' ? window.location.href : '')
-    const text = `Você está convidado para o 1 aninho da ${party.honoree}! 🎉 ${party.dateLabel}, ${party.timeLabel} · ${party.venueShort}. Confirme presença: ${url}`
-
+  async function shareSite() {
     if (navigator.share) {
       try {
-        await navigator.share({ title: party.eventTitle, text, url })
+        await navigator.share({ url: SITE_URL })
         return
       } catch {
-        /* user cancelled or unsupported — fallback */
+        /* cancelled — fallback */
       }
     }
 
-    window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer')
+    window.open(`https://wa.me/?text=${encodeURIComponent(SITE_URL)}`, '_blank', 'noopener,noreferrer')
   }
 
   return (
     <div className="fixed bottom-5 right-4 z-50 flex flex-col gap-2 sm:right-6">
       <button
         type="button"
-        onClick={shareWhatsApp}
+        onClick={shareSite}
         className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-white text-lilac-500 shadow-soft ring-1 ring-lilac-100 transition hover:bg-lilac-50"
-        aria-label="Compartilhar convite"
+        aria-label="Compartilhar site"
       >
         <Share2 className="h-5 w-5" />
       </button>

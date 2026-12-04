@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   title: `${party.eventTitle} — Convite Digital`,
   description: `Você está convidado para o ${party.ageLabel} da ${party.honoree}! ${party.dateLabel}, ${party.timeLabel}, no ${party.venue}. Confirme sua presença.`,
   metadataBase: new URL(
-    process.env['NEXT_PUBLIC_SITE_URL'] || 'https://aniversario-maite.vercel.app',
+    process.env['NEXT_PUBLIC_SITE_URL'] || 'https://maite.vercel.app',
   ),
   openGraph: {
     title: `${party.eventTitle} — Convite Digital`,

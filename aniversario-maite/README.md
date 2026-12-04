@@ -21,7 +21,7 @@ Cada RSVP é validado em `POST /api/rsvp` e enviado para **murilobiss@gmail.com*
 RESEND_API_KEY=re_...
 RSVP_TO_EMAIL=murilobiss@gmail.com
 RSVP_FROM_EMAIL=Convite Maitê <onboarding@resend.dev>
-NEXT_PUBLIC_SITE_URL=https://seu-dominio.vercel.app
+NEXT_PUBLIC_SITE_URL=https://maite.vercel.app
 ```
 
 Com domínio não verificado, o Resend só entrega para o e-mail da própria conta — por isso use `murilobiss@gmail.com` na conta do Resend.
